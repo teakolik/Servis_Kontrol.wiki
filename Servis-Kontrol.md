@@ -1,5 +1,5 @@
 ### Nedir Bu Script?
-Basit bir Bash Script ve Crontab üzerinde her dakika çalıştırsak, ilgili servisi sürekli kontrol eder. Stop olduğunu gördüğü zaman otomatik olarak servisi başlatır. Üstüne üstlük bir de bize e-posta gönderir. Servis stop durumdaydı start ettim.
+Basit bir Bash Script ve Crontab üzerinde her dakika çalıştırırsanız ilgili servisi sürekli kontrol eder. Servisin çalışmadığını görürse otomatik olarak servisi başlatır. Üstüne üstlük bir de bize e-posta gönderir. "Servis stop durumdaydı start ettim" Eğer servis start olmuyorsa yine size e-posta gönderir "Servis Patladı Yardım Lazım" şeklinde bilgi verir.
 
 ### Ayarlar
 Ayarlar menüsünde sadece servis ismini (mysql, http vesaire) ve e-posta adresinizi yazmanız yeterli olacaktır. 
